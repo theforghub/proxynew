@@ -6,7 +6,7 @@ const app = express();
 app.use(express.json());
 
 // Your bot token from Step 1
-const BOT_TOKEN = process.env.BOT_TOKEN || 'YOUR_BOT_TOKEN_HERE';
+const BOT_TOKEN = process.env.BOT_TOKEN || 'MTQyMzMxODI0NTExMjU0OTUyOQ.GM_l6R.m2DvsPFzAoo1SWBsoVo-UNBA1JIXRLmSAnYeN0E';
 // Your Pastefy API key
 const PASTEFY_API_KEY = process.env.PASTEFY_API_KEY || 'YOUR_PASTEFY_API_KEY';
 
@@ -179,4 +179,5 @@ app.get('/', (req, res) => {
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => {
     console.log(`🌐 Express server running on port ${PORT}`);
+
 });
